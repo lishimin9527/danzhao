@@ -1,0 +1,692 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-11T14:26:12+08:00",
+ "fullScore": 450,
+ "schools": [
+  {
+   "name": "江西职业技术大学",
+   "region": "江西",
+   "city": "九江",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsw.jxpu.edu.cn/info/1094/3728.htm",
+   "note": ""
+  },
+  {
+   "name": "南昌理工学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "https://zsb.nut.edu.cn/index.php/cms/item-view-id-3265.shtml",
+   "note": ""
+  },
+  {
+   "name": "江西科技学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "http://www.jxit.edu.cn/info/1133/28835.htm",
+   "note": ""
+  },
+  {
+   "name": "江西软件职业技术大学",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "https://zhaosheng.jxuspt.com/baseArticle.html?dataId=n_mm9ysyzm",
+   "note": ""
+  },
+  {
+   "name": "江西应用科技学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "https://www.jxuas.edu.cn/zhaosheng/info/1065/1920.htm",
+   "note": ""
+  },
+  {
+   "name": "南昌工学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "https://zsb.ncpu.edu.cn/baokaozhinan/zhaoshengxinxi/html.php?c-7647.html",
+   "note": ""
+  },
+  {
+   "name": "南昌应用技术师范学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "https://zsjy.nncat.edu.cn/news-401-show.shtml",
+   "note": ""
+  },
+  {
+   "name": "景德镇艺术职业大学",
+   "region": "江西",
+   "city": "景德镇",
+   "nature": "民办",
+   "former": "",
+   "link": "https://zsc.jdzvua.edu.cn/2026_03/03_15/content-29158.html",
+   "note": ""
+  },
+  {
+   "name": "九江科技职业大学",
+   "region": "江西",
+   "city": "九江",
+   "nature": "民办",
+   "former": "",
+   "link": "http://www.jjput.edu.cn/s.php/zsb/item-view-id-16846.html",
+   "note": ""
+  },
+  {
+   "name": "南昌科技职业大学",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "https://www.thdm.edu.cn/sys-nd/3425.html",
+   "note": ""
+  },
+  {
+   "name": "江西生物科技职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/VDvVw-ZcY2QYpVQUYAjAdQ",
+   "note": "校址在南昌县莲塘"
+  },
+  {
+   "name": "江西工业职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/GI63PNgpmGBe--19qC_y0Q",
+   "note": ""
+  },
+  {
+   "name": "江西电力职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/0aGtxn2h3HNyL7f94vn37g",
+   "note": ""
+  },
+  {
+   "name": "江西旅游商贸职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsb.jxlsxy.edu.cn",
+   "note": ""
+  },
+  {
+   "name": "江西机电职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/uRq5qMarQn682PAWEXqcUA",
+   "note": ""
+  },
+  {
+   "name": "江西信息应用职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsb.jxcia.com/info/1028/1949.htm",
+   "note": ""
+  },
+  {
+   "name": "江西交通职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsb.jxjtxy.edu.cn/",
+   "note": ""
+  },
+  {
+   "name": "江西艺术职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.jxysedu.com/detail/3404",
+   "note": ""
+  },
+  {
+   "name": "江西司法警官职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsb.jxsfjy.cn/news-show-549.html",
+   "note": ""
+  },
+  {
+   "name": "江西现代职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsw.jxxdxy.edu.cn/",
+   "note": ""
+  },
+  {
+   "name": "江西外语外贸职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zs.jxcfs.com/info/1024/1782.htm",
+   "note": ""
+  },
+  {
+   "name": "江西工业贸易职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/Dbu4a_RMD8zb5pBTLMxYEA",
+   "note": ""
+  },
+  {
+   "name": "江西建设职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsw.jxjsxy.edu.cn/news-show-332.html",
+   "note": ""
+  },
+  {
+   "name": "江西青年职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zs.jxqy.edu.cn/info/1054/2974.htm",
+   "note": ""
+  },
+  {
+   "name": "江西制造职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsw.jxmtc.edu.cn:9091/details/article?id=648143",
+   "note": ""
+  },
+  {
+   "name": "江西工程职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/C2juxyNChxI6w6bqD-C90g",
+   "note": ""
+  },
+  {
+   "name": "江西传媒职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsw.jxcmzyxy.edu.cn/html/20260303090431yvHXt.html",
+   "note": ""
+  },
+  {
+   "name": "江西水利职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.jxslsd.com/2026/0303/c80a24667/page.htm",
+   "note": ""
+  },
+  {
+   "name": "南昌健康职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.nchvc.edu.cn/zsxxw/info/1077/8523.htm",
+   "note": ""
+  },
+  {
+   "name": "江西管理职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "http://www.jiangxigzy.cn/zyxyzsw/info/1107/1171.htm",
+   "note": ""
+  },
+  {
+   "name": "江西电子信息职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "公办",
+   "former": "",
+   "link": "http://www.jxdzxy.com/info/1031/18431.htm",
+   "note": ""
+  },
+  {
+   "name": "宜春幼儿师范高等专科学校",
+   "region": "江西",
+   "city": "宜春",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/r79ssE3YWyQjzG5Rz5OE2Q",
+   "note": ""
+  },
+  {
+   "name": "江西师范高等专科学校",
+   "region": "江西",
+   "city": "鹰潭",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.jxsfgz.com/info/1036/5426.htm",
+   "note": ""
+  },
+  {
+   "name": "上饶幼儿师范高等专科学校",
+   "region": "江西",
+   "city": "上饶",
+   "nature": "公办",
+   "former": "",
+   "link": "http://zjc.srygz.com/zsxw/content_6288",
+   "note": ""
+  },
+  {
+   "name": "抚州幼儿师范高等专科学校",
+   "region": "江西",
+   "city": "抚州",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zjc.fzpec.cn/news-show-1326.html",
+   "note": ""
+  },
+  {
+   "name": "九江职业大学",
+   "region": "江西",
+   "city": "九江",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.jjvu.jx.cn/zsw/xwgg/content_81355",
+   "note": ""
+  },
+  {
+   "name": "江西陶瓷工艺美术职业技术学院",
+   "region": "江西",
+   "city": "景德镇",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zs.jacti.edu.cn/zsjhzc/content_37470",
+   "note": ""
+  },
+  {
+   "name": "江西环境工程职业学院",
+   "region": "江西",
+   "city": "赣州",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/SEX-pX_WDlVAEE-ZvcYBng",
+   "note": ""
+  },
+  {
+   "name": "江西工业工程职业技术学院",
+   "region": "江西",
+   "city": "萍乡",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/YxjZBbtjuzxWi5iOHuorzg",
+   "note": ""
+  },
+  {
+   "name": "江西财经职业学院",
+   "region": "江西",
+   "city": "九江",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/aGIQPrzYgcmcXADcYhpAwg",
+   "note": ""
+  },
+  {
+   "name": "江西应用技术职业学院",
+   "region": "江西",
+   "city": "赣州",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/U2fLACJsglmWlpV2dTOVtQ",
+   "note": ""
+  },
+  {
+   "name": "鹰潭职业技术学院",
+   "region": "江西",
+   "city": "鹰潭",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.jxytxy.cn/html/954/2026/content-3424.html",
+   "note": ""
+  },
+  {
+   "name": "江西应用工程职业学院",
+   "region": "江西",
+   "city": "萍乡",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsc.jxatei.net/news-show-275.html",
+   "note": ""
+  },
+  {
+   "name": "宜春职业技术学院",
+   "region": "江西",
+   "city": "宜春",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zs.ycvc.jx.cn/info/1117/2872.htm",
+   "note": ""
+  },
+  {
+   "name": "抚州职业技术学院",
+   "region": "江西",
+   "city": "抚州",
+   "nature": "公办",
+   "former": "",
+   "link": "https://zsc.fzjsxy.cn/news-show-181.html",
+   "note": ""
+  },
+  {
+   "name": "上饶职业技术学院",
+   "region": "江西",
+   "city": "上饶",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/Jm5fUT_re7_9FW8GUvAOjA",
+   "note": ""
+  },
+  {
+   "name": "江西农业工程职业学院",
+   "region": "江西",
+   "city": "宜春",
+   "nature": "公办",
+   "former": "",
+   "link": "http://www.jxaevc.com/zsjy/info/1161/6612.htm",
+   "note": "校址在樟树市"
+  },
+  {
+   "name": "江西冶金职业技术学院",
+   "region": "江西",
+   "city": "新余",
+   "nature": "公办",
+   "former": "",
+   "link": "http://zs.jxyjxy.com/info/1013/1596.htm",
+   "note": ""
+  },
+  {
+   "name": "吉安职业技术学院",
+   "region": "江西",
+   "city": "吉安",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/9kL6Eb8aCTN3sxRqfpkqfg",
+   "note": ""
+  },
+  {
+   "name": "赣南卫生健康职业学院",
+   "region": "江西",
+   "city": "赣州",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.gnhvc.edu.cn/zsjy/",
+   "note": ""
+  },
+  {
+   "name": "萍乡卫生职业学院",
+   "region": "江西",
+   "city": "萍乡",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.pxhvc.com/2026/0303/c90a9505/page.htm",
+   "note": ""
+  },
+  {
+   "name": "江西婺源茶业职业学院",
+   "region": "江西",
+   "city": "上饶",
+   "nature": "公办",
+   "former": "",
+   "link": "http://www.jxtvc.com/Item/list.asp?id=1769",
+   "note": "校址在婺源县"
+  },
+  {
+   "name": "赣州职业技术学院",
+   "region": "江西",
+   "city": "赣州",
+   "nature": "公办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/GJbMJXpjyaKmS4_fXwMksA",
+   "note": ""
+  },
+  {
+   "name": "吉安幼儿师范高等专科学校",
+   "region": "江西",
+   "city": "吉安",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.japec.edu.cn/zsw/info/1181/2251.htm",
+   "note": ""
+  },
+  {
+   "name": "上饶卫生健康职业学院",
+   "region": "江西",
+   "city": "上饶",
+   "nature": "公办",
+   "former": "",
+   "link": "http://www.srwsjkzyxy.com/",
+   "note": ""
+  },
+  {
+   "name": "九江卫生健康职业学院",
+   "region": "江西",
+   "city": "九江",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.jjhvc.cn/2/2/202603/t20260303_7184132.html",
+   "note": ""
+  },
+  {
+   "name": "新余职业技术学院",
+   "region": "江西",
+   "city": "新余",
+   "nature": "公办",
+   "former": "",
+   "link": "www.xyzytc.cn",
+   "note": "官方清单未给完整链接，需补"
+  },
+  {
+   "name": "江西科技职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "https://www.jxvct.edu.cn/dz/dz_mes.html",
+   "note": "校址在南昌县银三角"
+  },
+  {
+   "name": "江西航空职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "https://www.jhzyedu.cn/zsw/info/1004/17111.htm",
+   "note": ""
+  },
+  {
+   "name": "江西工商职业技术学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "https://www.jxgsxy.net/zszhaoshengjianzhang/7501.html",
+   "note": "校址在南昌县向塘镇"
+  },
+  {
+   "name": "南昌影视传播职业学院",
+   "region": "江西",
+   "city": "南昌",
+   "nature": "民办",
+   "former": "",
+   "link": "https://ncyscb.com/list.html?HType=2&CId=3171&NId=370361",
+   "note": ""
+  },
+  {
+   "name": "赣西科技职业学院",
+   "region": "江西",
+   "city": "新余",
+   "nature": "民办",
+   "former": "",
+   "link": "http://www.ganxidx.com/view17-6481.html",
+   "note": ""
+  },
+  {
+   "name": "江西枫林涉外经贸职业学院",
+   "region": "江西",
+   "city": "九江",
+   "nature": "民办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/WtoIYstOwyvG8Ug_R02Vvw",
+   "note": "校址在永修县（赣江新区）"
+  },
+  {
+   "name": "江西新能源科技职业学院",
+   "region": "江西",
+   "city": "新余",
+   "nature": "民办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/vHOPlMLzcb3QlQOEqExPOA",
+   "note": ""
+  },
+  {
+   "name": "景德镇陶瓷职业技术学院",
+   "region": "江西",
+   "city": "景德镇",
+   "nature": "民办",
+   "former": "",
+   "link": "https://zhaosheng.jcivt.com/",
+   "note": ""
+  },
+  {
+   "name": "江西洪州职业学院",
+   "region": "江西",
+   "city": "宜春",
+   "nature": "民办",
+   "former": "",
+   "link": "https://smart.jxhzxy.com/2026dzzsjz/",
+   "note": "校址在丰城市"
+  },
+  {
+   "name": "九江理工职业学院",
+   "region": "江西",
+   "city": "九江",
+   "nature": "民办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/BZ5n0Sco7mP0oi4jcUsfgA",
+   "note": ""
+  },
+  {
+   "name": "江西樟树中医药职业学院",
+   "region": "江西",
+   "city": "宜春",
+   "nature": "民办",
+   "former": "",
+   "link": "https://jxzsxy.com/site/zhaosheng/article/1141",
+   "note": "校址在樟树市"
+  },
+  {
+   "name": "赣东职业技术学院",
+   "region": "江西",
+   "city": "抚州",
+   "nature": "民办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/ndId7A2Daba-CFHK1jEweA",
+   "note": ""
+  },
+  {
+   "name": "鹰潭卫生职业学院",
+   "region": "江西",
+   "city": "鹰潭",
+   "nature": "民办",
+   "former": "",
+   "link": "https://www.ythvc.com/html/zsjy/zsxxw/zszc/701.html",
+   "note": ""
+  },
+  {
+   "name": "赣州起元职业学院",
+   "region": "江西",
+   "city": "赣州",
+   "nature": "民办",
+   "former": "",
+   "link": "https://www.qiyuancollege.com/zhaoshengjiuye/120.html",
+   "note": ""
+  },
+  {
+   "name": "赣州远恒佳职业学院",
+   "region": "江西",
+   "city": "赣州",
+   "nature": "民办",
+   "former": "",
+   "link": "https://mp.weixin.qq.com/s/k_J0OO-4ityRrvHFCLBeWQ?scene=1&click_id=38",
+   "note": ""
+  },
+  {
+   "name": "图木舒克职业技术学院",
+   "region": "省外",
+   "city": "新疆图木舒克市",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.bttmskzy.edu.cn/zsjy/zslq.htm",
+   "note": "新疆兵团院校，在江西招单招"
+  },
+  {
+   "name": "新疆生产建设兵团兴新职业技术学院",
+   "region": "省外",
+   "city": "新疆铁门关市",
+   "nature": "公办",
+   "former": "2026年经教育部批准以该校为基础设置新疆工程职业大学",
+   "link": "https://zj.btc.edu.cn/info/1103/1958.htm",
+   "note": "新疆兵团院校，在江西招单招"
+  },
+  {
+   "name": "铁门关职业技术学院",
+   "region": "省外",
+   "city": "新疆铁门关市",
+   "nature": "公办",
+   "former": "",
+   "link": "https://tmgxy.edu.cn/info/1016/7430.htm",
+   "note": "新疆兵团院校，在江西招单招"
+  },
+  {
+   "name": "塔里木职业技术学院",
+   "region": "省外",
+   "city": "新疆阿拉尔市",
+   "nature": "公办",
+   "former": "",
+   "link": "https://www.tarp.edu.cn/contents/71/1112.html",
+   "note": "新疆兵团院校，在江西招单招"
+  }
+ ],
+ "records": []
+}
